@@ -44,13 +44,7 @@ It recommends movies based on **content similarity** using NLP techniques like v
 
 ---
 
-# 🎥 Demo
 
-> Replace this GIF with your own.
-
-<img src="assets/demo.gif">
-
----
 
 # 📷 Screenshots
 
