@@ -187,15 +187,6 @@ requests
 pickle
 ```
 
----
-
-# 📸 GIF Preview
-
-Replace with your recording
-
-```
-assets/demo.gif
-```
 
 ---
 
